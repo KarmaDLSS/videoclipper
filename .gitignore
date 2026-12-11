@@ -1,0 +1,42 @@
+# Video & Media Files (large binaries)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+extracted_frames/
+uploads/
+videos/
+data/
+
+# Python & ML Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node & Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Docker & Infrastructure Volumes
+qdrant_storage/
+redis_data/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
